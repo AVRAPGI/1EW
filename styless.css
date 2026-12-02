@@ -1,0 +1,135 @@
+*{
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+.logo{
+    text-align: center;
+    padding: 12px;
+}
+
+header{
+    border: solid 2px black;
+    width: 1200px;
+    left: 110px;
+    margin-top: 10px;
+}
+
+
+
+.ali{
+    text-align: center;
+    padding: 12px;
+    word-spacing: 40px;
+    
+}
+
+.about{
+    word-spacing: normal
+}
+
+main{
+    width: 1200px;
+    left: 200px;
+   
+}
+
+.caja-azul{
+    border: solid 2px blue;
+    font-size: 22px;
+    padding-bottom: 100px;
+    color: blue;
+    background-color: rgb(79, 252, 217);
+
+}
+
+
+.caja12{
+    border: solid none;
+    float: left;
+    background-color: rgb(248, 172, 235);
+    text-align: center;
+    margin-left: 120px;
+    margin-right: 60px;
+    margin-bottom: 20px;
+    padding: 200px 40px 200px 40px
+}
+.caja12:hover{
+    background-color: red;
+
+}
+.caja11{
+    border: solid none;
+    background-color: rgb(248, 172, 235);
+    height: 450px;     
+    overflow-y: auto;
+    overflow-x: hidden;
+    text-align: center;
+    margin-right: 120px;
+    
+
+}
+.caja11:hover{
+    background-color: red;
+    
+}
+
+.caja-roja{
+    border: solid 2px red;
+    width: 1200px;
+    left: 400px;
+    text-align: center;
+    word-spacing: 70px;
+    padding-bottom: 2%;
+}
+
+ul{
+    list-style: none;
+    text-align: center;
+    margin: 0 auto;
+}
+
+li{
+    text-align: center;
+    display: inline;
+    
+}
+ 
+
+a:link{
+    color: green;
+}
+a:active{
+    color: yellow;
+}
+
+a:hover{
+    color: red;
+}
+
+
+
+.b-img{
+    border: solid gray;
+    margin-top: 30px;
+}
+
+section{
+    width: 1200px;
+    left: 400px;
+}
+
+footer{
+    border: solid black;
+    width: 1200px;
+    left: 60px;
+}
+
+.fotek{
+ border: solid 2px none;
+ text-align: center;
+ padding: 30px;
+ width: 480px;
+ 
+
+}
